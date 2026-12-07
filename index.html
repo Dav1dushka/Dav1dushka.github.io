@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>davyd velychko</title>
-<meta name="description" content="Davyd Velychko — junior software developer. Python backend, React frontend, network security.">
+<meta name="description" content="Davyd Velychko — Python developer. Telegram bots, automation scripts, FastAPI backends and React frontends; open-source tools for network security. Freelance since 2020.">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
-<meta property="og:title" content="davyd velychko — python backend · react frontend · network security">
-<meta property="og:description" content="Junior software developer. Open-source tools for networks and security: a packet-capture analyzer, a DNS resolver, a Redis-compatible server, a mini SIEM.">
+<meta property="og:title" content="davyd velychko — python developer · telegram bots · automation · fastapi &amp; react">
+<meta property="og:description" content="Python developer: Telegram bots, automation and web backends for clients since 2020. Open-source tools for networks and security: a packet-capture analyzer, a DNS resolver, a Redis-compatible server, a mini SIEM.">
 <meta property="og:url" content="https://dav1dushka.github.io/">
 <meta property="og:image" content="https://dav1dushka.github.io/og.png">
 <meta property="og:image:width" content="1200">
@@ -71,7 +71,7 @@
 
   /* project listing, styled like ls -l */
   .ls { list-style: none; margin: 0; padding: 0; }
-  .ls li { display: grid; grid-template-columns: 11ch 18ch 1fr auto; gap: 14px; padding: 7px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+  .ls li { display: grid; grid-template-columns: 11ch 23ch 1fr auto; gap: 14px; padding: 7px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
   .ls li:hover { background: linear-gradient(90deg, rgba(138,255,128,.05), transparent 70%); }
   .ls .perm { color: var(--faint); }
   .ls .name { color: #f2f2f2; }
@@ -151,7 +151,7 @@
 <body>
 <canvas id="field" aria-hidden="true"></canvas>
 <figure class="peek" id="peek" aria-hidden="true"></figure>
-<div class="keys" aria-hidden="true"><b>1</b>-<b>6</b> jump &nbsp;<b>/</b> terminal</div>
+<div class="keys" aria-hidden="true"><b>1</b>-<b>7</b> jump &nbsp;<b>/</b> terminal</div>
 
 <main>
   <header>
@@ -161,17 +161,18 @@
 ▀▀▀    ▀  </pre>
       <div class="who">
         <h1 data-scramble>davyd velychko</h1>
-        <p class="dim">junior software developer &mdash; python backend &middot; react frontend &middot; network security</p>
+        <p class="dim">python developer &mdash; telegram bots &middot; automation &middot; fastapi &amp; react &middot; network security</p>
       </div>
     </div>
 
     <dl class="status">
-      <dt>status</dt><dd><span class="dot" aria-hidden="true"></span>online &middot; open to work</dd>
-      <dt>looking for</dt><dd>a junior developer role &middot; remote or relocation</dd>
-      <dt>focus</dt><dd>backend services, networking, detection &amp; defensive security</dd>
+      <dt>status</dt><dd><span class="dot" aria-hidden="true"></span>online &middot; open to work &middot; taking freelance projects</dd>
+      <dt>i build</dt><dd>telegram bots, automation scripts, rest apis, react frontends</dd>
+      <dt>looking for</dt><dd>freelance tasks &middot; a junior developer role, remote or relocation</dd>
+      <dt>focus</dt><dd>python backend, networking, detection &amp; defensive security</dd>
       <dt>reach me</dt><dd><a href="mailto:davyd.velychko.tech@gmail.com">davyd.velychko.tech@gmail.com</a></dd>
       <dt>cv</dt><dd><a href="Davyd_Velychko_CV.pdf" download>download pdf</a> <span class="dim">&middot; one page</span></dd>
-      <dt>last update</dt><dd><time datetime="2026-11-26">2026-11-26</time></dd>
+      <dt>last update</dt><dd><time datetime="2026-12-07">2026-12-07</time></dd>
     </dl>
 
     <figure class="proof" aria-label="Output of pcaplens on a demo capture">
@@ -188,19 +189,34 @@
 <span class="lo">[LOW]   </span> TLS to 198.51.100.77 without a DNS lookup              +20s
 <span class="dim">&hellip; full report: </span><a href="https://dav1dushka.github.io/pcaplens/">dav1dushka.github.io/pcaplens</a></pre>
     </figure>
-    <p class="stats"><span><b>7</b> open-source tools</span> &middot; <span><b>230+</b> automated tests</span> &middot; <span>ci on every push</span> &middot; <span><b>5</b> live demos</span></p>
+    <p class="stats"><span>freelance since <b>2020</b></span> &middot; <span><b>8</b> open-source projects</span> &middot; <span><b>230+</b> automated tests</span> &middot; <span>ci on every push</span> &middot; <span><b>5</b> live demos</span></p>
   </header>
 
   <section id="about" aria-labelledby="h-about">
     <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-about" data-scramble>cat about.txt</span></p>
     <p>I started with frontend &mdash; React and TypeScript &mdash; and now write mostly backend software in Python. I like the layers most people never look at: packets, protocols, logs &mdash; the places where things break and where attacks hide.</p>
     <p>Most of what I build starts from a question like <span class="acc">&ldquo;how does this actually work?&rdquo;</span> So I built a DNS resolver, a Redis-compatible server and a packet-capture analyzer from scratch, each with tests, CI and documentation.</p>
-    <p>Diploma in software development (2025); now studying software engineering at Chernihiv Polytechnic. I worked in delivery and hospitality while studying, which taught me to be reliable and calm when things get busy.</p>
+    <p>Since 2020 I have also been building things for clients directly: Telegram bots and automation scripts for small businesses &mdash; for example a bot that schedules and tracks plant watering at a warehouse &mdash; and a website for a client.</p>
+    <p>I studied in two countries: informatics and telecommunications at ITIS &ldquo;Galileo Galilei&rdquo; in Livorno, Italy, and a diploma in software development in Kyiv (2025). Now I study software engineering at Chernihiv Polytechnic. Alongside that I completed Cisco networking courses and the Genius.Space frontend and full-stack track. I also worked in delivery and hospitality while studying, which taught me to be reliable and calm when things get busy.</p>
+  </section>
+
+  <section id="services" aria-labelledby="h-services">
+    <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-services" data-scramble>cat services.txt</span></p>
+    <dl class="kv">
+      <dt>telegram bots</dt><dd>aiogram &mdash; reminders, notifications, orders, admin panels, several languages</dd>
+      <dt>automation</dt><dd>scripts that take manual work off your hands: reports, scheduled tasks, data processing</dd>
+      <dt>backends</dt><dd>rest apis with fastapi, postgresql, redis, docker</dd>
+      <dt>frontends</dt><dd>react / typescript apps and responsive websites</dd>
+    </dl>
+    <p style="margin-top:14px">I write clean, tested code and explain what I did in plain words. Send me your task &mdash; I&rsquo;ll tell you honestly how I would solve it and how long it takes: <a href="mailto:davyd.velychko.tech@gmail.com">davyd.velychko.tech@gmail.com</a></p>
   </section>
 
   <section id="projects" aria-labelledby="h-projects">
     <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-projects" data-scramble>ls -l ~/projects</span></p>
     <ul class="ls">
+      <li><span class="perm">drwxr-xr-x</span><span class="name">telegram-reminder-bot</span>
+        <span class="desc">reminder bot with a calendar date picker, snooze, repeats, shared reminders and four languages<small>python &middot; aiogram &middot; sqlite &rarr; postgresql + redis + fastapi (v2) &middot; docker</small></span>
+        <span class="lk"><a href="https://github.com/Dav1dushka/web/tree/main/projects/telegram-reminder-bot">[src]</a></span></li>
       <li><span class="perm">drwxr-xr-x</span><span class="name">pcaplens</span>
         <span class="desc">finds attacks in pcap/pcapng captures: port scans, ARP spoofing, DNS tunnels, beaconing, clear-text passwords<small>python &middot; own parsers for pcap, tcp/ip, dns, tls (ja3) &middot; mitre att&amp;ck</small></span>
         <span class="lk"><a href="https://github.com/Dav1dushka/pcaplens">[src]</a><a href="https://dav1dushka.github.io/pcaplens/">[report]</a></span></li>
@@ -229,9 +245,8 @@
       <li><span class="perm">drwxr-x---</span><span class="name">identity-access-api</span><span class="desc">jwt auth, refresh-token rotation, roles, audit trail</span><span class="lk"><a href="https://github.com/Dav1dushka/web/tree/main/projects/identity-access-api">[src]</a></span></li>
       <li><span class="perm">drwxr-x---</span><span class="name">soc-triage-desk</span><span class="desc">ssh/auth log analysis with explainable alerts</span><span class="lk"><a href="https://github.com/Dav1dushka/web/tree/main/projects/soc-triage-desk">[src]</a></span></li>
       <li><span class="perm">drwxr-x---</span><span class="name">api-watchtower</span><span class="desc">uptime, latency and security-header checks</span><span class="lk"><a href="https://github.com/Dav1dushka/Api-Watchtower">[src]</a></span></li>
-      <li><span class="perm">drwxr-x---</span><span class="name">telegram-reminder-bot</span><span class="desc">reminders bot in four languages, aiogram</span><span class="lk"><a href="https://github.com/Dav1dushka/web/tree/main/projects/telegram-reminder-bot">[src]</a></span></li>
       <li><span class="perm">drwxr-x---</span><span class="name">network-calculator</span><span class="desc">ipv4 subnet calculator</span><span class="lk"><a href="https://github.com/Dav1dushka/Network-Calculator">[src]</a><a href="https://dav1dushka.github.io/Network-Calculator/">[live]</a></span></li>
-      <li><span class="perm">drwxr-x---</span><span class="name">passo</span><span class="desc">job-application tracker, installable pwa</span><span class="lk"><a href="https://github.com/Dav1dushka/Passo">[src]</a><a href="https://dav1dushka.github.io/Passo/">[live]</a></span></li>
+      <li><span class="perm">drwxr-x---</span><span class="name">passo</span><span class="desc">job-application tracker, installable pwa</span><span class="lk"><a href="https://github.com/Dav1dushka/Passo">[src]</a></span></li>
       <li><span class="perm">drwxr-x---</span><span class="name">it-asset-manager</span><span class="desc">inventory of it devices, react + typescript</span><span class="lk"><a href="https://github.com/Dav1dushka/it-asset-manager">[src]</a></span></li>
       <li><span class="perm">drwxr-x---</span><span class="name">weather</span><span class="desc">forecast dashboard on open-meteo</span><span class="lk"><a href="https://github.com/Dav1dushka/weather">[src]</a></span></li>
     </ul>
@@ -241,11 +256,12 @@
     <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-stack" data-scramble>cat stack.txt</span></p>
     <dl class="kv">
       <dt>languages</dt><dd>python, typescript, javascript, sql</dd>
-      <dt>backend</dt><dd>fastapi, asyncio, rest apis, pydantic, sqlalchemy, aiogram</dd>
+      <dt>backend</dt><dd>fastapi, asyncio, rest apis, pydantic, sqlalchemy</dd>
+      <dt>bots</dt><dd>aiogram, telegram bot api, inline keyboards, scheduled jobs, automation scripts</dd>
       <dt>data</dt><dd>postgresql, sqlite, redis</dd>
       <dt>network</dt><dd>tcp/ip, dns, tls handshakes, subnetting, sockets, pcap</dd>
       <dt>security</dt><dd>log analysis, detection rules, mitre att&amp;ck, auth &amp; password hashing, xss/csp</dd>
-      <dt>frontend</dt><dd>react, vite, canvas, chrome extensions</dd>
+      <dt>frontend</dt><dd>react, typescript, vite, html/css, responsive layout, canvas, chrome extensions</dd>
       <dt>tooling</dt><dd>git, linux, docker compose, github actions, pytest, ruff</dd>
     </dl>
   </section>
@@ -257,6 +273,14 @@
       <li><time datetime="2026-08">2026-08 &rarr; now</time><span>software engineering (f2 / 121) &middot; chernihiv polytechnic national university</span></li>
       <li><time datetime="2025-06">2022 &rarr; 2025</time><span>diploma in software development &middot; kyiv college of telecommunications and it</span></li>
       <li><time datetime="2022">2022 &rarr; 2026</time><span class="dim">courier, warehouse and restaurant jobs while studying</span></li>
+      <li><time datetime="2021">2021 &rarr; 2025</time><span>informatics &amp; telecommunications &middot; itis &ldquo;galileo galilei&rdquo;, livorno, italy</span></li>
+      <li><time datetime="2020-01">2020 &rarr; now</time><span>freelance python developer &middot; telegram bots, automation scripts and a website for direct clients</span></li>
+    </ul>
+
+    <p class="sub"># courses</p>
+    <ul class="log">
+      <li><span class="dim">cisco netacad</span><span>introduction to networks &middot; networking devices and initial configuration</span></li>
+      <li><span class="dim">genius.space</span><span>html/css specialist &middot; frontend developer &middot; full-stack developer</span></li>
     </ul>
   </section>
 
@@ -280,7 +304,7 @@
       <dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/davydvelychko">linkedin.com/in/davydvelychko</a></dd>
       <dt>cv</dt><dd><a href="Davyd_Velychko_CV.pdf" download>Davyd_Velychko_CV.pdf</a> &middot; one page, pdf</dd>
     </dl>
-    <p style="margin-top:14px">Write about anything: a role, a project, a bug you think I&rsquo;d enjoy. <span class="cursor" aria-hidden="true"></span></p>
+    <p style="margin-top:14px">Write about anything: a role, a freelance task, a project, a bug you think I&rsquo;d enjoy. <span class="cursor" aria-hidden="true"></span></p>
   </section>
 
   <div class="term" id="terminal">
@@ -543,13 +567,14 @@ api.other.test.  120  A  198.51.100.7` },
       "  whoami            who is this",
       "  ls                projects",
       "  open <project>    open a project's source (try: open pcaplens)",
+      "  services          what i can build for you",
       "  stack, log, contact, about   jump to a section",
       "  mail              copy my email address",
       "  cv                download my cv (pdf)",
       "  langs             spoken languages",
       "  clear, history, date",
     ].join("\n"),
-    whoami: () => "davyd velychko — junior software developer. python backend, react frontend, network security. open to work.",
+    whoami: () => "davyd velychko — python developer. telegram bots, automation, fastapi & react, network security. freelance since 2020, open to work.",
     ls: () => projects.map((p) => pad(p.name + "/", 20) + p.desc).join("\n"),
     open: (arg) => {
       if (!arg) return "usage: open <project>   (" + projects.map((p) => p.name).join(", ") + ")";
@@ -558,7 +583,7 @@ api.other.test.  120  A  198.51.100.7` },
       window.open(p.links[0].href, "_blank", "noopener");
       return `opening ${p.links[0].href.replace("https://", "")}`;
     },
-    about: section("about"), stack: section("stack"), log: section("log"), contact: section("contact"),
+    about: section("about"), services: section("services"), stack: section("stack"), log: section("log"), contact: section("contact"),
     cv: () => {
       const a = document.createElement("a");
       a.href = "Davyd_Velychko_CV.pdf"; a.download = "";
@@ -615,8 +640,8 @@ api.other.test.  120  A  198.51.100.7` },
 
   say("velychko.sh 1.0 — type help, or tab to complete.", "ok");
 
-  // -- keyboard: 1-6 jump to sections, / focuses the terminal ---------------------------------
-  const order = ["about", "projects", "stack", "log", "langs", "contact"];
+  // -- keyboard: 1-7 jump to sections, / focuses the terminal ---------------------------------
+  const order = ["about", "services", "projects", "stack", "log", "langs", "contact"];
   document.addEventListener("keydown", (e) => {
     if (e.target === input || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === "/") { e.preventDefault(); input.focus(); input.scrollIntoView({ block: "center" }); }

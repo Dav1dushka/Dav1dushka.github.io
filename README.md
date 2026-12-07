@@ -7,4 +7,4 @@ Personal site of Davyd Velychko — https://dav1dushka.github.io
 - Works with JavaScript disabled; the animated background and the terminal are progressive enhancements.
 - Respects `prefers-reduced-motion`.
 
-Keys on the page: `1`–`6` jump to sections, `/` opens the terminal (try `help`).
+Keys on the page: `1`–`7` jump to sections, `/` opens the terminal (try `help`).
