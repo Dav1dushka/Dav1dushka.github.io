@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>давыд величко</title>
+<meta name="description" content="Давыд Величко — Python-разработчик. Telegram-боты, скрипты автоматизации, бэкенды на FastAPI и фронтенды на React; open-source инструменты для сетевой безопасности. Фриланс с 2020 года.">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="давыд величко — python-разработчик · telegram-боты · автоматизация · fastapi и react">
+<meta property="og:description" content="Python-разработчик: Telegram-боты, автоматизация и веб-бэкенды для клиентов с 2020 года. Open-source инструменты для сетей и безопасности: анализатор сетевого трафика, DNS-резолвер, Redis-совместимый сервер, мини-SIEM.">
+<meta property="og:url" content="https://dav1dushka.github.io/ru/">
+<meta property="og:image" content="https://dav1dushka.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dav1dushka.github.io/ru/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23050505'/%3E%3Crect x='3' y='11' width='7' height='2' fill='%238aff80'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="en" href="https://dav1dushka.github.io/">
+<link rel="alternate" hreflang="ru" href="https://dav1dushka.github.io/ru/">
+<link rel="alternate" hreflang="it" href="https://dav1dushka.github.io/it/">
+<link rel="alternate" hreflang="x-default" href="https://dav1dushka.github.io/">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<canvas id="field" aria-hidden="true"></canvas>
+<figure class="peek" id="peek" aria-hidden="true"></figure>
+<nav class="lang" aria-label="язык"><a href="/" lang="en" hreflang="en">en</a> <a href="/ru/" lang="ru" hreflang="ru" aria-current="page">ru</a> <a href="/it/" lang="it" hreflang="it">it</a></nav>
+<div class="keys" aria-hidden="true"><b>1</b>-<b>7</b> разделы &nbsp;<b>/</b> терминал</div>
+
+<main>
+  <header>
+    <div class="top">
+<pre aria-hidden="true">█▀▀▄ █   █
+█  █ ▀▄ ▄▀
+▀▀▀    ▀  </pre>
+      <div class="who">
+        <h1 data-scramble>давыд величко</h1>
+        <p class="dim">python-разработчик &mdash; telegram-боты &middot; автоматизация &middot; fastapi и react &middot; сетевая безопасность</p>
+      </div>
+    </div>
+
+    <dl class="status">
+      <dt>статус</dt><dd><span class="dot" aria-hidden="true"></span>онлайн &middot; открыт к предложениям &middot; беру фриланс-проекты</dd>
+      <dt>делаю</dt><dd>telegram-боты, скрипты автоматизации, rest api, фронтенды на react</dd>
+      <dt>ищу</dt><dd>фриланс-задачи &middot; позицию junior-разработчика, удалённо или с релокацией</dd>
+      <dt>фокус</dt><dd>бэкенд на python, сети, обнаружение атак и защита</dd>
+      <dt>связь</dt><dd><a href="mailto:davyd.velychko.tech@gmail.com">davyd.velychko.tech@gmail.com</a></dd>
+      <dt>резюме</dt><dd><a href="/Davyd_Velychko_CV.pdf" download>скачать pdf</a> <span class="dim">&middot; одна страница, на английском</span></dd>
+      <dt>обновлено</dt><dd><time datetime="2026-12-07">2026-12-07</time></dd>
+    </dl>
+
+    <figure class="proof" aria-label="Вывод pcaplens на демонстрационном дампе">
+      <figcaption class="proof-head"><span>~/projects/pcaplens</span><span>реальные находки, сокращено &middot; синтетический демо-дамп</span></figcaption>
+<pre id="proof"><span class="acc">$</span> pcaplens office.pcapng
+4,827 packets, 4.9 MB over 600 s &middot; 11 findings: 5 high, 4 medium, 2 low
+
+<span class="hi">[HIGH]  </span> FTP login in clear text (password not shown)           +140s
+<span class="hi">[HIGH]  </span> ARP spoofing: 192.168.1.1 claimed by 2 devices         +190s
+<span class="hi">[HIGH]  </span> Port scan of 192.168.1.50 (open: 21, 22, 80, 445)      +200s
+<span class="hi">[HIGH]  </span> Possible DNS tunnel via exfil-tunnel.example           +300s
+<span class="md">[MEDIUM]</span> Regular check-ins to update-check.example, every 30 s   +20s
+<span class="md">[MEDIUM]</span> Large upload to files.storage-drop.example, 2.6 MB     +540s
+<span class="lo">[LOW]   </span> TLS to 198.51.100.77 without a DNS lookup              +20s
+<span class="dim">&hellip; полный отчёт: </span><a href="https://dav1dushka.github.io/pcaplens/">dav1dushka.github.io/pcaplens</a></pre>
+    </figure>
+    <p class="stats"><span>фриланс с <b>2020</b></span> &middot; <span><b>8</b> open-source проектов</span> &middot; <span><b>230+</b> автотестов</span> &middot; <span>ci на каждый push</span> &middot; <span><b>5</b> живых демо</span></p>
+  </header>
+
+  <section id="about" aria-labelledby="h-about">
+    <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-about" data-scramble>cat about.txt</span></p>
+    <p>Я начинал с фронтенда &mdash; React и TypeScript &mdash; а сейчас пишу в основном бэкенд на Python. Мне нравятся слои, в которые большинство никогда не заглядывает: пакеты, протоколы, логи &mdash; места, где всё ломается и где прячутся атаки.</p>
+    <p>Почти всё, что я делаю, начинается с вопроса <span class="acc">&laquo;а как это на самом деле работает?&raquo;</span> Поэтому я с нуля написал DNS-резолвер, Redis-совместимый сервер и анализатор сетевого трафика &mdash; каждый с тестами, CI и документацией.</p>
+    <p>С 2020 года я также работаю напрямую с клиентами: Telegram-боты и скрипты автоматизации для малого бизнеса &mdash; например, бот, который планирует и отслеживает полив растений на складе, &mdash; и сайт для одного клиента.</p>
+    <p>Я учился в двух странах: информатика и телекоммуникации в ITIS &laquo;Galileo Galilei&raquo; в Ливорно (Италия) и диплом по разработке ПО в Киеве (2025). Сейчас изучаю программную инженерию в Черниговской политехнике. Параллельно прошёл сетевые курсы Cisco и программу Genius.Space по фронтенду и full-stack. Во время учёбы работал в доставке и общепите &mdash; это научило меня быть надёжным и спокойным, когда всё горит.</p>
+  </section>
+
+  <section id="services" aria-labelledby="h-services">
+    <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-services" data-scramble>cat services.txt</span></p>
+    <dl class="kv">
+      <dt>telegram-боты</dt><dd>aiogram &mdash; напоминания, уведомления, заказы, админ-панели, несколько языков</dd>
+      <dt>автоматизация</dt><dd>скрипты, которые снимают с вас ручную работу: отчёты, задачи по расписанию, обработка данных</dd>
+      <dt>бэкенды</dt><dd>rest api на fastapi, postgresql, redis, docker</dd>
+      <dt>фронтенды</dt><dd>приложения на react / typescript и адаптивные сайты</dd>
+    </dl>
+    <p style="margin-top:14px">Пишу чистый код с тестами и объясняю, что сделал, простыми словами. Пришлите задачу &mdash; честно скажу, как бы я её решил и сколько это займёт: <a href="mailto:davyd.velychko.tech@gmail.com">davyd.velychko.tech@gmail.com</a></p>
+  </section>
+
+  <section id="projects" aria-labelledby="h-projects">
+    <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-projects" data-scramble>ls -l ~/projects</span></p>
+    <ul class="ls">
+      <li><span class="perm">drwxr-xr-x</span><span class="name">telegram-reminder-bot</span>
+        <span class="desc">бот-напоминалка: выбор даты в календаре, отложить, повторы, общие напоминания, четыре языка<small>python &middot; aiogram &middot; sqlite &rarr; postgresql + redis + fastapi (v2) &middot; docker</small></span>
+        <span class="lk"><a href="https://github.com/Dav1dushka/web/tree/main/projects/telegram-reminder-bot">[src]</a></span></li>
+      <li><span class="perm">drwxr-xr-x</span><span class="name">pcaplens</span>
+        <span class="desc">находит атаки в дампах pcap/pcapng: сканирование портов, ARP-спуфинг, DNS-туннели, beaconing, пароли открытым текстом<small>python &middot; свои парсеры for pcap, tcp/ip, dns, tls (ja3) &middot; mitre att&amp;ck</small></span>
+        <span class="lk"><a href="https://github.com/Dav1dushka/pcaplens">[src]</a><a href="https://dav1dushka.github.io/pcaplens/">[report]</a></span></li>
+      <li><span class="perm">drwxr-xr-x</span><span class="name">sentinel</span>
+        <span class="desc">self-hosted мониторинг безопасности: агент логов &rarr; правила обнаружения &rarr; панель алертов<small>fastapi &middot; postgresql &middot; redis &middot; react &middot; docker</small></span>
+        <span class="lk"><a href="https://github.com/Dav1dushka/sentinel">[src]</a><a href="https://dav1dushka.github.io/sentinel/">[demo]</a></span></li>
+      <li><span class="perm">drwxr-xr-x</span><span class="name">minidis</span>
+        <span class="desc">сервер, совместимый с redis: работает с redis-cli и redis-py, истечение по ttl, append-only хранение<small>python &middot; asyncio &middot; resp protocol</small></span>
+        <span class="lk"><a href="https://github.com/Dav1dushka/minidis">[src]</a></span></li>
+      <li><span class="perm">drwxr-xr-x</span><span class="name">rootwalk</span>
+        <span class="desc">dns-резолвер с нуля: проходит root &rarr; tld &rarr; домен и показывает каждый шаг<small>python &middot; rfc 1035 wire format &middot; udp/tcp</small></span>
+        <span class="lk"><a href="https://github.com/Dav1dushka/rootwalk">[src]</a></span></li>
+      <li><span class="perm">drwxr-xr-x</span><span class="name">linklens</span>
+        <span class="desc">расширение для браузера, которое показывает, куда на самом деле ведёт ссылка: гомоглифы, похожие домены, обманчивый текст ссылки<small>typescript &middot; chrome mv3 &middot; punycode</small></span>
+        <span class="lk"><a href="https://github.com/Dav1dushka/linklens">[src]</a><a href="https://dav1dushka.github.io/linklens/">[demo]</a></span></li>
+      <li><span class="perm">drwxr-xr-x</span><span class="name">firewall-defense</span>
+        <span class="desc">игра: пиши правила файрвола, чтобы пропускать пользователей и не пускать атакующих, 8 уровней<small>typescript &middot; canvas &middot; язык правил в стиле iptables</small></span>
+        <span class="lk"><a href="https://github.com/Dav1dushka/firewall-defense">[src]</a><a href="https://dav1dushka.github.io/firewall-defense/">[play]</a></span></li>
+      <li><span class="perm">drwxr-xr-x</span><span class="name">subnet-sprint</span>
+        <span class="desc">игра на 60 секунд по разбиению на подсети, разбирает каждую ошибку бит за битом<small>typescript &middot; математика ipv4</small></span>
+        <span class="lk"><a href="https://github.com/Dav1dushka/subnet-sprint">[src]</a><a href="https://dav1dushka.github.io/subnet-sprint/">[play]</a></span></li>
+    </ul>
+
+    <p class="sub"># ранние работы</p>
+    <ul class="ls old">
+      <li><span class="perm">drwxr-x---</span><span class="name">identity-access-api</span><span class="desc">jwt-авторизация, ротация refresh-токенов, роли, журнал аудита</span><span class="lk"><a href="https://github.com/Dav1dushka/web/tree/main/projects/identity-access-api">[src]</a></span></li>
+      <li><span class="perm">drwxr-x---</span><span class="name">soc-triage-desk</span><span class="desc">анализ логов ssh/auth с понятными алертами</span><span class="lk"><a href="https://github.com/Dav1dushka/web/tree/main/projects/soc-triage-desk">[src]</a></span></li>
+      <li><span class="perm">drwxr-x---</span><span class="name">api-watchtower</span><span class="desc">проверка доступности, задержек и заголовков безопасности</span><span class="lk"><a href="https://github.com/Dav1dushka/Api-Watchtower">[src]</a></span></li>
+      <li><span class="perm">drwxr-x---</span><span class="name">network-calculator</span><span class="desc">калькулятор подсетей ipv4</span><span class="lk"><a href="https://github.com/Dav1dushka/Network-Calculator">[src]</a><a href="https://dav1dushka.github.io/Network-Calculator/">[live]</a></span></li>
+      <li><span class="perm">drwxr-x---</span><span class="name">passo</span><span class="desc">трекер откликов на вакансии, устанавливаемое pwa</span><span class="lk"><a href="https://github.com/Dav1dushka/Passo">[src]</a></span></li>
+      <li><span class="perm">drwxr-x---</span><span class="name">it-asset-manager</span><span class="desc">учёт it-оборудования, react + typescript</span><span class="lk"><a href="https://github.com/Dav1dushka/it-asset-manager">[src]</a></span></li>
+      <li><span class="perm">drwxr-x---</span><span class="name">weather</span><span class="desc">панель прогноза погоды на open-meteo</span><span class="lk"><a href="https://github.com/Dav1dushka/weather">[src]</a></span></li>
+    </ul>
+  </section>
+
+  <section id="stack" aria-labelledby="h-stack">
+    <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-stack" data-scramble>cat stack.txt</span></p>
+    <dl class="kv">
+      <dt>языки</dt><dd>python, typescript, javascript, sql</dd>
+      <dt>backend</dt><dd>fastapi, asyncio, rest apis, pydantic, sqlalchemy</dd>
+      <dt>боты</dt><dd>aiogram, telegram bot api, inline-клавиатуры, задачи по расписанию, скрипты автоматизации</dd>
+      <dt>данные</dt><dd>postgresql, sqlite, redis</dd>
+      <dt>сети</dt><dd>tcp/ip, dns, tls-рукопожатия, подсети, сокеты, pcap</dd>
+      <dt>безопасность</dt><dd>анализ логов, правила обнаружения, mitre att&amp;ck, авторизация и хеширование паролей, xss/csp</dd>
+      <dt>фронтенд</dt><dd>react, typescript, vite, html/css, адаптивная вёрстка, canvas, расширения chrome</dd>
+      <dt>инструменты</dt><dd>git, linux, docker compose, github actions, pytest, ruff</dd>
+    </dl>
+  </section>
+
+  <section id="log" aria-labelledby="h-log">
+    <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-log" data-scramble>tail ~/log</span></p>
+    <ul class="log">
+      <li><time datetime="2026-11">2026-11</time><span>выпустил pcaplens, minidis, firewall-defense, rootwalk, linklens, subnet-sprint, sentinel</span></li>
+      <li><time datetime="2026-08">2026-08 &rarr; сейчас</time><span>инженерия программного обеспечения (f2 / 121) &middot; национальный университет &laquo;черниговская политехника&raquo;</span></li>
+      <li><time datetime="2025-06">2022 &rarr; 2025</time><span>диплом по разработке программного обеспечения &middot; киевский колледж телекоммуникаций и it</span></li>
+      <li><time datetime="2022">2022 &rarr; 2026</time><span class="dim">курьер, склад и ресторан параллельно с учёбой</span></li>
+      <li><time datetime="2021">2021 &rarr; 2025</time><span>информатика и телекоммуникации &middot; itis &laquo;galileo galilei&raquo;, ливорно, италия</span></li>
+      <li><time datetime="2020-01">2020 &rarr; сейчас</time><span>python-разработчик на фрилансе &middot; telegram-боты, скрипты автоматизации и сайт для прямых клиентов</span></li>
+    </ul>
+
+    <p class="sub"># курсы</p>
+    <ul class="log">
+      <li><span class="dim">cisco netacad</span><span>introduction to networks &middot; networking devices and initial configuration</span></li>
+      <li><span class="dim">genius.space</span><span>html/css specialist &middot; frontend developer &middot; full-stack developer</span></li>
+    </ul>
+  </section>
+
+  <section id="langs" aria-labelledby="h-langs">
+    <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-langs" data-scramble>locale -a</span></p>
+    <dl class="kv">
+      <dt>украинский</dt><dd><span class="bar">██████<i>░</i></span> родной</dd>
+      <dt>русский</dt><dd><span class="bar">██████<i>░</i></span> родной</dd>
+      <dt>белорусский</dt><dd><span class="bar">████<i>░░░</i></span> b2</dd>
+      <dt>итальянский</dt><dd><span class="bar">███<i>░░░░</i></span> b1</dd>
+      <dt>английский</dt><dd><span class="bar">███<i>░░░░</i></span> b1</dd>
+      <dt>польский</dt><dd><span class="bar">██<i>░░░░░</i></span> a2</dd>
+    </dl>
+  </section>
+
+  <section id="contact" aria-labelledby="h-contact">
+    <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-contact" data-scramble>cat contact.txt</span></p>
+    <dl class="kv">
+      <dt>почта</dt><dd><a href="mailto:davyd.velychko.tech@gmail.com">davyd.velychko.tech@gmail.com</a></dd>
+      <dt>github</dt><dd><a href="https://github.com/Dav1dushka">github.com/Dav1dushka</a></dd>
+      <dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/davydvelychko">linkedin.com/in/davydvelychko</a></dd>
+      <dt>резюме</dt><dd><a href="/Davyd_Velychko_CV.pdf" download>Davyd_Velychko_CV.pdf</a> &middot; одна страница, pdf, на английском</dd>
+    </dl>
+    <p style="margin-top:14px">Пишите о чём угодно: вакансия, фриланс-задача, проект, баг, который мне наверняка понравится. <span class="cursor" aria-hidden="true"></span></p>
+  </section>
+
+  <div class="term" id="terminal">
+    <div class="term-head"><span>visitor@velychko: ~</span><span id="hint" hidden>набери <span class="acc">help</span></span></div>
+    <noscript><div class="nojs">терминалу нужен javascript. всё остальное работает без него.</div></noscript>
+    <div id="out" role="log" aria-live="polite" hidden></div>
+    <form class="line" id="line" hidden autocomplete="off">
+      <label for="cmd">visitor@velychko:~$</label>
+      <input id="cmd" spellcheck="false" autocapitalize="off" aria-label="команда терминала">
+    </form>
+  </div>
+
+  <footer>
+    <p>0 трекеров &middot; 0 cookies &middot; 0 внешних запросов &middot; работает с отключённым javascript</p>
+    <p>чистый html, css и немного javascript &middot; без фреймворков &middot; &copy; 2026 давыд величко</p>
+  </footer>
+</main>
+
+<script src="/site.js" defer></script>
+</body>
+</html>
