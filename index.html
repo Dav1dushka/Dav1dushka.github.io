@@ -189,7 +189,7 @@
 <span class="lo">[LOW]   </span> TLS to 198.51.100.77 without a DNS lookup              +20s
 <span class="dim">&hellip; full report: </span><a href="https://dav1dushka.github.io/pcaplens/">dav1dushka.github.io/pcaplens</a></pre>
     </figure>
-    <p class="stats"><span>freelance since <b>2020</b></span> &middot; <span><b>9</b> open-source projects</span> &middot; <span><b>270+</b> automated tests</span> &middot; <span>ci on every push</span> &middot; <span><b>6</b> live demos</span></p>
+    <p class="stats"><span>freelance since <b>2020</b></span> &middot; <span><b>10</b> open-source projects</span> &middot; <span><b>310+</b> automated tests</span> &middot; <span>ci on every push</span> &middot; <span><b>7</b> live demos</span></p>
   </header>
 
   <section id="about" aria-labelledby="h-about">
@@ -214,6 +214,9 @@
   <section id="projects" aria-labelledby="h-projects">
     <p class="prompt"><span class="u">davyd@velychko</span>:~$ <span class="cmd" id="h-projects" data-scramble>ls -l ~/projects</span></p>
     <ul class="ls">
+      <li><span class="perm">drwxr-xr-x</span><span class="name">brio-crm</span>
+        <span class="desc">multi-tenant sales crm: drag-and-drop pipeline, contacts, tasks, team roles, audit log, revenue dashboard, live updates<small>fastapi &middot; postgresql row-level security &middot; websockets &middot; react + typescript &middot; docker &middot; 48 tests + e2e</small></span>
+        <span class="lk"><a href="https://github.com/Dav1dushka/brio-crm">[src]</a><a href="https://dav1dushka.github.io/brio-crm/">[live]</a></span></li>
       <li><span class="perm">drwxr-xr-x</span><span class="name">comanda</span>
         <span class="desc">full-stack ordering system for a pizzeria: guest phone menu with pizza extras, live kitchen display, takeaway numbers, admin stats, table QR codes, three languages<small>python &middot; starlette + pydantic &middot; sqlite &middot; react + typescript &middot; server-sent events &middot; jwt &middot; docker &middot; 45 tests</small></span>
         <span class="lk"><a href="https://github.com/Dav1dushka/comanda">[src]</a><a href="https://dav1dushka.github.io/comanda/#service">[live]</a></span></li>
@@ -459,6 +462,7 @@
 
   // -- project previews: a small picture follows the pointer over a project row ----------------
   const PEEK = {
+    "brio-crm": { img: "assets/brio.webp", cap: "dashboard: forecast, revenue by month, funnel" },
     comanda: { img: "assets/comanda.webp", cap: "live service: guest phone and kitchen display" },
     pcaplens: { img: "assets/pcaplens.webp", cap: "html report with a timeline of findings" },
     sentinel: { img: "assets/sentinel.webp", cap: "alerts dashboard, demo mode" },
